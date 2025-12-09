@@ -1,0 +1,38 @@
+ilk olarak e mailimiz için uygulama şifresi almamız gerekir.
+
+✔️ Gmail Uygulama Şifresi Alma
+
+Google hesabına gir
+
+"Güvenlik" → 2 Adımlı Doğrulama aç
+
+Sonra aşağıda Uygulama Şifreleri kısmına gir
+
+Uygulama: Mail
+
+Cihaz: Diğer → "ESP32" yaz
+
+Sana 16 haneli bir şifre verir → SMTP şifresi bu!
+
+şifreyi kopyaladıktan sonra kodda belirttiğim yere şifreyi yaz 
+
+koddaki diğer yerleri de kendine göre düzenle ve esp32 cam e kodu atabilirsiniz 
+
+esp32 cam e kod yüklemeyi bilmiyorsanız şöyle yapabilirsiniz 
+
+esp32 cam modülünün üzerindeki 4 pine usb to ttl dönüştürücüsünü bağlayın 
+
+bağlantılar 
+
+tx == rx
+rx == tx
+3.3v==3.3v
+gnd==gnd
+
+ve esp32 cam in kod yükleme moduna almak için gpio 0 pini ile gnd pinini birbirine bağlıyoruz kodumuz yüklendikten sonra bu pinleri birbirinden ayrımalısınız
+
+son olarak pır sensörünün bağlantıları
+
+gnd==gnd
+5v==5v
+sinyal==gpio 13
